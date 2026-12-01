@@ -445,6 +445,10 @@ Compositional transpilation and visualization libraries for OpenSCAD.
   - ![Last commit](https://img.shields.io/github/last-commit/JohnStrunk/WhateverSCAD)
   - **Description:** Parametric OpenSCAD modules (`WWall`, `SWall`) that generate wave‑ or zig‑zag‑patterned walls to introduce relief areas and mitigate shrinkage‑induced warping in ABS prints, with optional solid framing for seamless integration into larger designs
 
+- **Printaro Tools**
+  - **Website:** [printaro-tools.com](https://printaro-tools.com)
+  - **Description:** 440+ free parametric generators written in OpenSCAD and run in the browser via openscad-wasm: name signs and keychains, Gridfinity bins and baseplates, boxes, calibration tests and more. Customize, preview in 3D and download STL or multi-color 3MF, no account.
+
 ## Assemblies & Multi‑Part
 
 - **Constructive**
