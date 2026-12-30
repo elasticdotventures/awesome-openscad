@@ -785,6 +785,10 @@ Compositional transpilation and visualization libraries for OpenSCAD.
 
 ## Novel & Interesting
 
+- **Openscad Nature Kit**
+  - **Repo:** [Widebug/openscad-nature-kit](https://github.com/Widebug/openscad-nature-kit) ![Last commit](https://img.shields.io/github/last-commit/Widebug/openscad-nature-kit) 
+  - **Description:** Animal models sculpted through code and math in OpenSCAD. There will be more added in the future!
+  
 - **Simple Paste Extruder**
 
   - **Repo:** [keesj/simple-paste-extruder](https://github.com/keesj/simple-paste-extruder) ![Last commit](https://img.shields.io/github/last-commit/keesj/simple-paste-extruder)
