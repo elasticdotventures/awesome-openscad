@@ -210,6 +210,14 @@ Compositional transpilation and visualization libraries for OpenSCAD.
   - **Status:** Active
   - **Link:** [models.makewithtech.com](https://models.makewithtech.com/)
 
+- **1off OpenSCAD customizer**
+
+  - **Environment:** Web-based customizer
+  - **Syntax & Workflow:** Open a single `.scad` file and change its Customizer settings in a form
+  - **Key Features:** Runs OpenSCAD in the browser, 3D preview, STL export, BOSL2 support, no account, files stay on your computer. `text()` and other external libraries are not supported yet
+  - **Status:** Active
+  - **Link:** [1off.trade/openscad](https://www.1off.trade/openscad/)
+
 ## Editor & IDE Extensions
 
 - **VS Code (OpenSCAD Language Support)**
